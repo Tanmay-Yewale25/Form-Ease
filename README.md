@@ -80,9 +80,11 @@ python form.py
 ```
 
 ## 👨‍💻 Developer
+Tanmay
 
 **FormEase** is an independent software development project focused on practical digital solutions, Python application development, database integration, and user-friendly software design.
 
 ---
 
 *FormEase – Making Digital Form Management Simple and Efficient.*
+
